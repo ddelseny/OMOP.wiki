@@ -4,6 +4,8 @@
 https://athena.ohdsi.org/auth/register
 •	Dans la section Download du site Athena : Se loguer et sélectionner les vocabulaires de destination à télécharger en fonction de vos besoins. Ex. : Loinc, Specimen Type, etc.
 
+
+
  
 
 •	Cliquer sur Download vocabularies 
